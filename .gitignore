@@ -1,0 +1,24 @@
+# Secretos
+.env
+
+# Documentos del usuario (se conserva solo la carpeta vacía)
+docs/*
+!docs/.gitkeep
+*.pdf
+
+# Base vectorial generada por ingest.py
+chroma_db/
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
